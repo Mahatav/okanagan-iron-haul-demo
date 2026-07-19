@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Okanagan Iron Haul | Towing &amp; Hauling, Kelowna BC</title>
+<meta name="description" content="Okanagan Iron Haul — towing, scrap and equipment hauling in Kelowna and the Central Okanagan. Demo concept site." />
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap');
+:root{--ink:#141619;--steel:#22262B;--amber:#F5A623;--paper:#F6F5F3;--line:rgba(20,22,25,.12);}
+*{box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{margin:0;font-family:'Barlow',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0 0 .4em;}
+img{display:block;max-width:100%;}
+.demo-banner{background:var(--amber);color:var(--ink);text-align:center;font-size:13px;padding:9px 16px;font-weight:700;}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px;}
+header{position:sticky;top:0;background:var(--ink);z-index:30;}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;}
+.logo{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:24px;color:#fff;text-transform:uppercase;text-decoration:none;}
+.logo span{color:var(--amber);}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:var(--ink);font-weight:700;font-size:15px;padding:14px 28px;text-decoration:none;cursor:pointer;border:none;text-transform:uppercase;letter-spacing:.04em;font-family:'Barlow',sans-serif;transition:transform .15s;}
+.btn:hover{transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px;}
+.hero{position:relative;min-height:78vh;display:flex;align-items:center;overflow:hidden;padding:0;background:var(--ink);}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45;}
+.hero-inner{position:relative;z-index:2;padding:80px 28px;width:100%;color:#fff;}
+.hero .tag{display:inline-block;background:var(--amber);color:var(--ink);font-weight:700;font-size:13px;padding:6px 14px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:20px;}
+.hero h1{font-size:clamp(3rem,8vw,6rem);font-weight:800;line-height:.95;max-width:14ch;}
+.hero p{font-size:18px;max-width:44ch;color:rgba(255,255,255,.85);margin:18px 0 32px;}
+.hero .phone-line{display:flex;gap:18px;align-items:center;flex-wrap:wrap;}
+.hero .phone-line a.tel{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:var(--amber);text-decoration:none;}
+section{padding:80px 0;}
+.eyebrow{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#A97913;margin-bottom:12px;}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.svc{background:#fff;border-top:4px solid var(--amber);padding:30px;box-shadow:0 8px 24px rgba(20,22,25,.06);}
+.svc h3{font-size:22px;}
+.svc p{margin:0;font-size:15px;color:rgba(20,22,25,.65);}
+.steps{background:var(--steel);color:#fff;padding:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;}
+.step b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:44px;color:var(--amber);line-height:1;}
+.step h3{color:#fff;font-size:20px;margin:10px 0 6px;}
+.step p{margin:0;font-size:14px;color:rgba(255,255,255,.7);}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start;}
+form label{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px;color:rgba(20,22,25,.6);}
+form input,form select,form textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);background:#fff;font-family:'Barlow',sans-serif;font-size:15px;margin-bottom:18px;}
+form input:focus,form select:focus,form textarea:focus{outline:3px solid var(--amber);}
+.ok{display:none;background:#FEF3D7;border:2px solid var(--amber);padding:16px;font-size:14px;font-weight:600;margin-bottom:18px;}
+.map-embed{border:0;width:100%;height:320px;filter:grayscale(30%);}
+footer{padding:44px 0 34px;text-align:center;background:var(--ink);color:rgba(255,255,255,.65);font-size:13px;}
+footer .fine{font-size:11px;max-width:60ch;margin:12px auto 0;color:rgba(255,255,255,.4);}
+@media (max-width:860px){.services,.steps,.quote-grid{grid-template-columns:1fr;}.steps{padding:36px;}}
+</style>
+</head>
+<body>
+<div class="demo-banner">DEMO CONCEPT SITE — a design sample built for Okanagan Iron Haul, not yet live for the business</div>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">Okanagan <span>Iron Haul</span></a>
+  <a class="btn" href="tel:2505754798" style="padding:10px 20px;font-size:14px;">Call Now</a>
+</nav></div></header>
+
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=1800&q=80&auto=format&fit=crop" alt="Heavy truck on the highway at dusk" />
+  <div class="hero-inner wrap">
+    <span class="tag">Kelowna &amp; Central Okanagan</span>
+    <h1>Stuck? Scrapping? We haul iron.</h1>
+    <p>Okanagan Iron Haul moves what others won't — vehicle towing, scrap car removal, and equipment hauling across the Central Okanagan.</p>
+    <div class="phone-line">
+      <a class="tel" href="tel:2505754798">250-575-4798</a>
+      <a class="btn" href="#quote">Request a haul</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+<section>
+  <span class="eyebrow">What we haul</span>
+  <h2 style="font-size:clamp(1.9rem,3.5vw,2.8rem);">Three ways we can help</h2>
+  <div class="services" style="margin-top:32px;">
+    <div class="svc"><h3>Vehicle towing</h3><p>Cars, trucks, and vans — breakdowns, buys, and backyard rescues, moved where they need to go.</p></div>
+    <div class="svc"><h3>Scrap car removal</h3><p>That project that never happened? We'll haul it off, and depending on the vehicle, pay you for it.</p></div>
+    <div class="svc"><h3>Equipment &amp; iron</h3><p>Trailers, machinery, farm iron, and heavy odds and ends across the Central Okanagan.</p></div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Call or text</h3><p>Tell us what it is and where it sits. Photos help.</p></div>
+    <div class="step"><b>2</b><h3>Get a price</h3><p>Straight quote on the phone — no site-visit games for standard jobs.</p></div>
+    <div class="step"><b>3</b><h3>It's gone</h3><p>We show up when we say and haul it that day where we can.</p></div>
+  </div>
+</section>
+
+<section id="quote" style="padding-top:0;">
+  <div class="quote-grid">
+    <div>
+      <span class="eyebrow">Request a haul</span>
+      <h2 style="font-size:clamp(1.7rem,3vw,2.4rem);">Tell us what needs moving</h2>
+      <p style="font-size:15px;color:rgba(20,22,25,.65);">Based at 4321 Ladd Crt, Kelowna. Licensed City of Kelowna towing service (#4101630).</p>
+      <iframe class="map-embed" title="Okanagan Iron Haul service area map, Kelowna" src="https://maps.google.com/maps?q=Kelowna+BC&z=11&output=embed" loading="lazy" style="margin-top:20px;"></iframe>
+    </div>
+    <div>
+      <div class="ok" id="ok">Got it — we'll call you back with a price. <em>(Demo form — nothing was actually sent.)</em></div>
+      <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';this.reset();">
+        <label for="name">Name</label><input id="name" required />
+        <label for="phone">Phone</label><input id="phone" type="tel" required />
+        <label for="what">What needs hauling?</label>
+        <select id="what" required><option value="">Choose…</option><option>Vehicle tow</option><option>Scrap car removal</option><option>Equipment / machinery</option><option>Something else</option></select>
+        <label for="where">Where is it?</label><input id="where" placeholder="Neighbourhood or address" required />
+        <label for="notes">Details</label><textarea id="notes" rows="3" placeholder="Make/model, running or not, access…"></textarea>
+        <button class="btn" type="submit" style="width:100%;justify-content:center;">Get my price</button>
+      </form>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer><div class="wrap">
+  <p>&copy; 2026 Okanagan Iron Haul — demo site created as a design sample.</p>
+  <p class="fine">This concept site was put together by a local web design service as an unsolicited sample. Not affiliated with or endorsed by Okanagan Iron Haul. If you'd rather not be contacted again about this, just reply and let us know.</p>
+</div></footer>
+</body>
+</html>
